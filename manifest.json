@@ -15,8 +15,8 @@
   },
 
   "icons": {
-    "48": "icons/icon-v3-48.svg",
-    "96": "icons/icon-v3-96.svg"
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png"
   },
 
   "permissions": [
@@ -30,20 +30,20 @@
 
   "action": {
     "default_icon": {
-      "48": "icons/icon-v3-48.svg",
-      "96": "icons/icon-v3-96.svg"
+      "48": "icons/icon-48.png",
+      "96": "icons/icon-96.png"
     },
     "default_title": "Word & Read Counter",
     "default_popup": "popup/popup.html",
     "theme_icons": [
       {
-        "light": "icons/icon-light-v3-48.svg",
-        "dark": "icons/icon-v3-48.svg",
+        "light": "icons/icon-light-48.png",
+        "dark": "icons/icon-48.png",
         "size": 48
       },
       {
-        "light": "icons/icon-light-v3-96.svg",
-        "dark": "icons/icon-v3-96.svg",
+        "light": "icons/icon-light-96.png",
+        "dark": "icons/icon-96.png",
         "size": 96
       }
     ]
