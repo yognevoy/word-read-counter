@@ -1,0 +1,55 @@
+{
+  "manifest_version": 3,
+  "name": "Word & Read Counter",
+  "version": "0.1.0",
+  "description": "Reading Time and Word Counter",
+  "homepage_url": "https://github.com/yognevoy/word-read-counter",
+
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "wordreadcounter@gmail.com"
+    }
+  },
+
+  "icons": {
+    "48": "icons/icon-v3-48.svg",
+    "96": "icons/icon-v3-96.svg"
+  },
+
+  "permissions": [
+    "contextMenus",
+    "activeTab"
+  ],
+
+  "background": {
+    "scripts": ["background.js"]
+  },
+
+  "action": {
+    "default_icon": {
+      "48": "icons/icon-v3-48.svg",
+      "96": "icons/icon-v3-96.svg"
+    },
+    "default_title": "Word & Read Counter",
+    "default_popup": "popup/popup.html",
+    "theme_icons": [
+      {
+        "light": "icons/icon-light-v3-48.svg",
+        "dark": "icons/icon-v3-48.svg",
+        "size": 48
+      },
+      {
+        "light": "icons/icon-light-v3-96.svg",
+        "dark": "icons/icon-v3-96.svg",
+        "size": 96
+      }
+    ]
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content_scripts/word-read-counter.js"]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word & Read Counter</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container" id="word-read-counter-popup">
+        <div class="source-top" id="source-label">Page</div>
+
+        <div class="stat-row">
+            <span class="stat-label">Theme</span>
+            <button class="pill theme-toggle-trigger" title="Toggle theme">
+                <span class="pill-track"><span class="pill-thumb"></span></span>
+            </button>
+        </div>
+        <div class="stat-row">
+            <span class="stat-label">Words</span>
+            <span class="stat-value" id="word-count">0</span>
+        </div>
+        <div class="stat-row">
+            <span class="stat-label">Characters</span>
+            <span class="stat-value" id="char-count">0</span>
+        </div>
+        <div class="stat-row">
+            <span class="stat-label">Reading time</span>
+            <span class="stat-value" id="read-time">0 min</span>
+        </div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
